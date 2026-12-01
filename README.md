@@ -23,8 +23,7 @@
 <!-- ========================= ABOUT ========================= -->
 ## About Me
 
-A curious human who likes building for something better.
-
+A curious human who likes building for something **better**.
 <br/>
 
 <!-- ========================= TECH STACK ========================= -->
@@ -47,8 +46,7 @@ A curious human who likes building for something better.
 <h2 align="center">GitHub Statistics</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=NotACoder335&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotACoder335&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="./github-metrics.svg" alt="GitHub stats and top languages" />
 </p>
 
 <p align="center">
