@@ -29,7 +29,7 @@ A curious human who likes building for something **better**.
 <!-- ========================= TECH STACK ========================= -->
 <h2 align="center">Tech Stack</h2>
 
-<h4 align="center">🤖 AI / ML</h4>
+<h4 align="center"> AI / ML</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,opencv,pytorch,tensorflow,sklearn,numpy&theme=dark" alt="AI/ML" />
 </p>
@@ -40,23 +40,23 @@ A curious human who likes building for something **better**.
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
 </p>
 
-<h4 align="center">💻 Programming Languages</h4>
+<h4 align="center"> Programming Languages</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,cs,js,ts,bash&theme=dark" alt="Languages" /><img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" /><img src="https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white" alt="GDScript" />
 </p>
 
-<h4 align="center">🛠️ Development</h4>
+<h4 align="center"> Development</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=fastapi,electron,react,unity,godot,html,css&theme=dark" alt="Development" />
 </p>
 
-<h4 align="center">🧰 Tools &amp; Databases</h4>
+<h4 align="center"> Tools &amp; Databases</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,linux,ubuntu,mysql&theme=dark" alt="Tools" />
   <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" />
 </p>
 
-<h4 align="center">🎨 Creative &amp; Hardware</h4>
+<h4 align="center"> Creative &amp; Hardware</h4>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ps,pr,arduino&theme=dark" alt="Creative and hardware" />
 </p>
